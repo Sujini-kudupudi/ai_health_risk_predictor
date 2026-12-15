@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HealthAI — Early Health Risk Detection</title>
+<link rel="stylesheet" href="css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="orb orb-1"></div>
+<div class="orb orb-2"></div>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a href="#hero" class="logo">
+    <div class="logo-icon">❤</div>
+    Health<span>AI</span>
+  </a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#about">About</a></li>
+    <li><a href="#features">Features</a></li>
+    <li><a href="#predict">Predict</a></li>
+    <li><a href="#tech">Tech</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="#predict" class="nav-cta">Get Started</a></li>
+  </ul>
+  <div class="hamburger" id="hamburger" onclick="toggleNav()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-content">
+    <div class="hero-badge">
+      <div class="badge-dot"></div>
+      AI-Powered Health Intelligence
+    </div>
+    <h1>Detect Health Risks <span class="accent">Before</span> They Become Problems</h1>
+    <p class="hero-sub">AI Health Risk Predictor uses machine learning to analyze your health data and identify potential risks early — giving you the power to act before symptoms appear.</p>
+    <div class="hero-btns">
+      <a href="#predict" class="btn-primary">Get Started</a>
+      <a href="#about" class="btn-outline">Learn More</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-item">
+        <div class="stat-num" data-target="94">0</div>
+        <div class="stat-label">% Prediction accuracy</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">3x</div>
+        <div class="stat-label">Earlier detection</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num" data-target="12">0</div>
+        <div class="stat-label">+ Risk categories</div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="pulse-ring"></div>
+    <div class="pulse-ring delay-1"></div>
+    <div class="pulse-ring delay-2"></div>
+    <div class="heart-icon">❤</div>
+    <div class="floating-card card-1">
+      <span class="fc-icon">🧬</span>
+      <span>DNA Analysis</span>
+    </div>
+    <div class="floating-card card-2">
+      <span class="fc-icon">📊</span>
+      <span>Risk Score: 24</span>
+    </div>
+    <div class="floating-card card-3">
+      <span class="fc-icon">✅</span>
+      <span>Low Risk</span>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-tag">// The Problem & Solution</div>
+      <h2>Why <span class="accent">Early Detection</span> Matters</h2>
+      <p class="section-sub">Most diseases are far more treatable when caught early. The challenge is most people don't know they're at risk until it's too late.</p>
+    </div>
+    <div class="about-grid">
+      <div class="about-card reveal">
+        <div class="about-icon icon-red">⚠️</div>
+        <h3>The Problem: Late Detection</h3>
+        <p>Over 60% of chronic disease diagnoses come at advanced stages when treatment options are limited and outcomes are significantly worse. Traditional healthcare relies on reactive rather than preventive care, leaving patients unaware of growing risks. By the time symptoms appear, critical windows for early intervention have already closed.</p>
+        <ul class="about-list">
+          <li>Advanced-stage diagnoses are 4× more costly to treat</li>
+          <li>Survival rates drop 60–80% when detected late</li>
+          <li>Most patients show no early symptoms</li>
+        </ul>
+      </div>
+      <div class="about-card reveal">
+        <div class="about-icon icon-cyan">🤖</div>
+        <h3>The Solution: AI-Powered Prevention</h3>
+        <p>Our AI model analyzes multiple health parameters simultaneously — lifestyle, biometrics, and medical history — to surface personalized risk scores months or years before clinical symptoms emerge. With real-time feedback and actionable recommendations, you can take control of your health trajectory today.</p>
+        <ul class="about-list">
+          <li>Multi-factor ML risk scoring engine</li>
+          <li>Personalized, actionable recommendations</li>
+          <li>Continuous monitoring & trend analysis</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section id="features">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-tag">// Core Capabilities</div>
+      <h2>Built for <span class="accent">Proactive</span> Health</h2>
+      <p class="section-sub">A comprehensive platform designed to put the power of medical AI directly in your hands.</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card reveal">
+        <span class="feature-icon">🔍</span>
+        <h3>Risk Prediction Engine</h3>
+        <p>Multi-factor ML model evaluates age, BMI, habits, and history to generate a precise personal risk score.</p>
+      </div>
+      <div class="feature-card reveal">
+        <span class="feature-icon">💡</span>
+        <h3>Personalized Insights</h3>
+        <p>Every report is unique to you — tailored suggestions based on your specific profile and risk drivers.</p>
+      </div>
+      <div class="feature-card reveal">
+        <span class="feature-icon">⏱️</span>
+        <h3>Early Disease Detection</h3>
+        <p>Identify risk patterns for cardiovascular disease, diabetes, hypertension, and more before symptoms arise.</p>
+      </div>
+      <div class="feature-card reveal">
+        <span class="feature-icon">📊</span>
+        <h3>Dashboard Analytics</h3>
+        <p>Intuitive visual dashboard presents your risk level, contributing factors, and progress over time.</p>
+      </div>
+      <div class="feature-card reveal">
+        <span class="feature-icon">🔒</span>
+        <h3>Private & Secure</h3>
+        <p>Your health data is encrypted end-to-end. We never share or sell your information to third parties.</p>
+      </div>
+      <div class="feature-card reveal">
+        <span class="feature-icon">📱</span>
+        <h3>Fully Responsive</h3>
+        <p>Works seamlessly across all devices — desktop, tablet, and mobile — so your health data is always accessible.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PREDICT FORM -->
+<section id="predict">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-tag">// AI Prediction Tool</div>
+      <h2>Check Your <span class="accent">Health Risk</span></h2>
+      <p class="section-sub">Fill in your health details and let our AI engine generate your personalized risk assessment.</p>
+    </div>
+
+    <div class="predict-wrapper reveal">
+      <form id="healthForm">
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="age">Age</label>
+            <input type="number" id="age" name="age" placeholder="e.g. 35" min="10" max="100" required>
+          </div>
+          <div class="form-group">
+            <label for="gender">Gender</label>
+            <select id="gender" name="gender" required>
+              <option value="" disabled selected>Select gender</option>
+              <option value="male">Male</option>
+              <option value="female">Female</option>
+              <option value="other">Other / Prefer not to say</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="weight">Weight (kg)</label>
+            <input type="number" id="weight" name="weight" placeholder="e.g. 72" min="20" max="300" required>
+          </div>
+          <div class="form-group">
+            <label for="height">Height (cm)</label>
+            <input type="number" id="height" name="height" placeholder="e.g. 170" min="80" max="250" required>
+          </div>
+          <div class="form-group">
+            <label for="smoking">Smoking Habit</label>
+            <select id="smoking" name="smoking" required>
+              <option value="" disabled selected>Select habit</option>
+              <option value="0">Non-smoker</option>
+              <option value="1">Occasional</option>
+              <option value="2">Regular smoker</option>
+              <option value="3">Heavy smoker</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="exercise">Exercise Level</label>
+            <select id="exercise" name="exercise" required>
+              <option value="" disabled selected>Select level</option>
+              <option value="3">Very Active (5+ days/week)</option>
+              <option value="2">Moderately Active (2–4 days)</option>
+              <option value="1">Lightly Active (1 day/week)</option>
+              <option value="0">Sedentary</option>
+            </select>
+          </div>
+          <div class="form-group full">
+            <label for="medical">Medical History</label>
+            <select id="medical" name="medical" required>
+              <option value="" disabled selected>Select medical history</option>
+              <option value="0">No significant history</option>
+              <option value="1">Family history of heart disease</option>
+              <option value="2">Diabetes or pre-diabetes</option>
+              <option value="3">Hypertension</option>
+              <option value="4">Multiple chronic conditions</option>
+            </select>
+          </div>
+        </div>
+        <div id="form-error" class="form-error" style="display:none"></div>
+        <button type="submit" class="submit-btn" id="submitBtn">
+          <span id="btnText">⚡ Analyze My Health Risk</span>
+          <span id="btnLoader" style="display:none">Analyzing...</span>
+        </button>
+      </form>
+    </div>
+
+    <!-- RESULT -->
+    <div id="result-section">
+      <div class="result-card">
+        <div class="result-header">
+          <div>
+            <div class="result-title" id="result-title">Your Risk Assessment</div>
+            <div class="result-sub" id="result-sub">Based on your provided health data</div>
+          </div>
+          <div class="risk-badge" id="risk-badge">—</div>
+        </div>
+        <div class="risk-meter">
+          <div class="meter-label">
+            <span>Risk Score</span>
+            <span id="meter-pct">—</span>
+          </div>
+          <div class="meter-track">
+            <div class="meter-fill" id="meter-fill" style="width:0%"></div>
+          </div>
+        </div>
+        <div class="result-breakdown" id="result-breakdown"></div>
+        <div class="suggestions">
+          <h4>Personalized Recommendations</h4>
+          <div id="suggestion-list"></div>
+        </div>
+        <button class="btn-outline retry-btn" onclick="resetForm()">↩ Try Again</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TECH -->
+<section id="tech">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-tag">// Technology Stack</div>
+      <h2>Powered by Modern <span class="accent">Technology</span></h2>
+      <p class="section-sub">Built on a proven stack combining web technologies with advanced AI and machine learning.</p>
+    </div>
+    <div class="tech-grid reveal">
+      <div class="tech-pill">
+        <div class="t-icon" style="background:rgba(255,153,0,0.15);color:#ffa500">H</div>HTML5
+      </div>
+      <div class="tech-pill">
+        <div class="t-icon" style="background:rgba(41,114,235,0.15);color:#2972eb">C</div>CSS3
+      </div>
+      <div class="tech-pill">
+        <div class="t-icon" style="background:rgba(240,219,79,0.15);color:#e8d44d">JS</div>JavaScript
+      </div>
+      <div class="tech-pill">
+        <div class="t-icon" style="background:rgba(55,197,154,0.15);color:#37c59a">Py</div>Python
+      </div>
+      <div class="tech-pill">
+        <div class="t-icon" style="background:rgba(255,110,70,0.15);color:#ff6e46">ML</div>Machine Learning
+      </div>
+      <div class="tech-pill">
+        <div class="t-icon" style="background:rgba(0,212,255,0.15);color:#00d4ff">SK</div>Scikit-learn
+      </div>
+      <div class="tech-pill">
+        <div class="t-icon" style="background:rgba(150,100,255,0.15);color:#a064ff">TF</div>TensorFlow
+      </div>
+      <div class="tech-pill">
+        <div class="t-icon" style="background:rgba(0,180,120,0.15);color:#00b478">Fk</div>Flask
+      </div>
+      <div class="tech-pill">
+        <div class="t-icon" style="background:rgba(255,255,255,0.07);color:#e8eaf6">DB</div>SQLite
+      </div>
+    </div>
+
+    <div class="arch-diagram reveal">
+      <div class="arch-title">System Architecture</div>
+      <div class="arch-flow">
+        <div class="arch-node">
+          <div class="arch-icon">🖥️</div>
+          <div class="arch-label">Frontend</div>
+          <div class="arch-sub">HTML/CSS/JS</div>
+        </div>
+        <div class="arch-arrow">→</div>
+        <div class="arch-node">
+          <div class="arch-icon">🔗</div>
+          <div class="arch-label">REST API</div>
+          <div class="arch-sub">Flask / JSON</div>
+        </div>
+        <div class="arch-arrow">→</div>
+        <div class="arch-node">
+          <div class="arch-icon">🤖</div>
+          <div class="arch-label">ML Model</div>
+          <div class="arch-sub">Python / Sklearn</div>
+        </div>
+        <div class="arch-arrow">→</div>
+        <div class="arch-node">
+          <div class="arch-icon">🗄️</div>
+          <div class="arch-label">Database</div>
+          <div class="arch-sub">SQLite</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-tag">// Get In Touch</div>
+      <h2>Contact <span class="accent">Our Team</span></h2>
+      <p class="section-sub">Have questions about HealthAI? We'd love to hear from you.</p>
+    </div>
+    <div class="contact-wrapper reveal">
+      <form id="contactForm">
+        <div class="form-stack">
+          <div class="form-group">
+            <label for="cname">Your Name</label>
+            <input type="text" id="cname" name="name" placeholder="e.g. Priya Sharma" required>
+          </div>
+          <div class="form-group">
+            <label for="cemail">Email Address</label>
+            <input type="email" id="cemail" name="email" placeholder="you@example.com" required>
+          </div>
+          <div class="form-group">
+            <label for="cmsg">Message</label>
+            <textarea id="cmsg" name="message" placeholder="Tell us how we can help..." required></textarea>
+          </div>
+          <button type="submit" class="submit-btn">Send Message →</button>
+          <div id="contact-msg"></div>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-content">
+    <div class="footer-logo">
+      <div class="logo-icon" style="width:28px;height:28px;font-size:13px">❤</div>
+      Health<span>AI</span>
+    </div>
+    <p>© 2024 HealthAI — AI System for Early Health Risk Detection</p>
+    <p class="footer-disclaimer">For informational purposes only. Always consult a qualified medical professional for health decisions.</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
